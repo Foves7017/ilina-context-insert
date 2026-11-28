@@ -1,0 +1,54 @@
+{
+  "name": "dsh-plugin-ilina-context-insert",
+  "version": "0.5.0",
+  "description": "External HTTP endpoint that injects text into a DSH session, optionally waking the agent",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-0 <0.3.0",
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "http",
+    "endpoint",
+    "context",
+    "injection"
+  ],
+  "icon": "icon.svg",
+  "author": "Richard",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Richard2091/dsh-plugin-ilina-context-insert.git"
+  },
+  "homepage": "https://github.com/Richard2091/dsh-plugin-ilina-context-insert#readme",
+  "bugs": {
+    "url": "https://github.com/Richard2091/dsh-plugin-ilina-context-insert/issues"
+  }
+}

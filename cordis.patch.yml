@@ -1,0 +1,14 @@
+# ilina-context-insert 的 profile 补丁层。
+#
+# 装进 profile 后插入一个插件行：在 dsh webServer 上挂一条 exact 路由，
+# 外部调用方带 Bearer token POST 文本，插件把它作为带自有来源标记
+# （kind: ilina-http-content，界面呈现为上下文注入行）的消息 followup 到指定会话。
+#
+# token 必须由启动环境提供，缺失时插件激活失败：
+#   export ILINA_CONTEXT_INSERT_TOKEN="$(openssl rand -hex 32)"
+- insert:
+    - id: ilina-context-insert
+      name: 'dsh-plugin-ilina-context-insert'
+      config:
+        path: /ilina/context/insert
+        tokenEnv: ILINA_CONTEXT_INSERT_TOKEN

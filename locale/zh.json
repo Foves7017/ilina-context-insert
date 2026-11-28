@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ilina 外部上下文注入",
+    "description": "在 DSH 的 webServer 上开一个 HTTP 端点，把外部文本投递到指定会话：静默写入历史，或用它唤醒 Agent 开始新一轮。"
+  }
+}

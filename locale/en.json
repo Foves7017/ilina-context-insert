@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ilina Context Insert",
+    "description": "Opens an HTTP endpoint on the DSH web server that delivers external text into a chosen session, either silently or as a turn that wakes the agent."
+  }
+}
