@@ -45,10 +45,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Richard2091/dsh-plugin-ilina-context-insert.git"
+    "url": "git+https://github.com/Foves7017/ilina-context-insert.git"
   },
-  "homepage": "https://github.com/Richard2091/dsh-plugin-ilina-context-insert#readme",
+  "homepage": "https://github.com/Foves7017/ilina-context-insert#readme",
   "bugs": {
-    "url": "https://github.com/Richard2091/dsh-plugin-ilina-context-insert/issues"
+    "url": "https://github.com/Foves7017/ilina-context-insert/issues"
   }
 }

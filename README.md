@@ -17,11 +17,11 @@
 插件同时是 bundle 和插件。从 GitHub 直接装：
 
 ```sh
-dsh plugin --profile desktop add github:Richard2091/dsh-plugin-ilina-context-insert
+dsh plugin --profile desktop add github:Foves7017/ilina-context-insert
 ```
 
 也可以打开 Web 界面的 **Plugins** 页安装，spec 填同一条。
-要锁死到某次提交，用 `github:Richard2091/dsh-plugin-ilina-context-insert#<完整 SHA>`。
+要锁死到某次提交，用 `github:Foves7017/ilina-context-insert#<完整 SHA>`。
 
 包是纯 JavaScript，没有 `prepare` 构建脚本，安装时不会要求 pnpm 的 `allowBuilds` 授权。
 本地开发时可以用 `link:` 装一份 checkout。
@@ -32,7 +32,7 @@ dsh plugin --profile desktop add github:Richard2091/dsh-plugin-ilina-context-ins
 ## 配套
 
 投递本身不依赖别的插件。但如果外部来源要通过 MCP 回读「是哪个会话在说话」，
-先装 [`dsh-plugin-mcp-session-meta`](https://github.com/Richard2091/dsh-plugin-mcp-session-meta)——
+先装 [`dsh-plugin-mcp-session-meta`](https://github.com/Foves7017/ilina-mcp-session-meta)——
 它负责把会话身份写进 MCP 请求的 `params._meta`。顺序上它是前置。
 
 
